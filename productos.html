@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Productos - AR López</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/productos.css">
+</head>
+
+<body>
+
+<header>
+   <div class="row align-items-center" id="encabezado">
+
+    <div class="col-8 col-md-4 d-flex align-items-center gap-2">
+        <img src="img/logo.png" id="logo">
+        <p id="nombre">AR López</p>
+    </div>
+
+
+</div>
+
+<div class="row" id="nav">
+    <ul class="nav justify-content-center flex-column flex-md-row text-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link active" href="productos.html">Productos</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+    </ul>
+</div>
+</header>
+
+<main class="container mt-4">
+
+<h2 class="titulo text-center mb-4">Nuestros Productos</h2>
+
+<!-- CATEGORÍAS -->
+<div class="categorias text-center mb-4">
+
+    <button class="btnCat active" onclick="filtrar('todos')">Todos</button>
+    <button class="btnCat" onclick="filtrar('habitacion')">Habitación</button>
+    <button class="btnCat" onclick="filtrar('baño')">Baño</button>
+    <button class="btnCat" onclick="filtrar('sala')">Sala</button>
+    <button class="btnCat" onclick="filtrar('otro')">Otros</button>
+
+</div>
+
+<!-- PRODUCTOS -->
+<div class="row g-3">
+
+    <div class="col-6 col-md-4 col-lg-3 producto habitacion">
+        <a href="camacuna.html" class="cardProducto">
+            <img src="img/cama cuna 1.jpeg">
+            <h4>Cama Cuna</h4>
+            <button>Ver más</button>
+        </a>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 producto habitacion">
+        <a href="cunas.html" class="cardProducto">
+            <img src="img/cuna 1.jpeg">
+            <h4>Cunas</h4>
+            <button>Ver más</button>
+        </a>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 producto habitacion">
+        <a href="combo.html" class="cardProducto">
+            <img src="img/combo 2.jpeg">
+            <h4>Combo Espejo + Puff</h4>
+            <button>Ver más</button>
+        </a>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 producto otro">
+        <a href="escritorio.html" class="cardProducto">
+            <img src="img/escritorio 1.jpg">
+            <h4>Escritorio</h4>
+            <button>Ver más</button>
+        </a>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 producto habitacion">
+        <a href="closet.html" class="cardProducto">
+            <img src="img/closet 1.jpg">
+            <h4>Closet Artesanal</h4>
+            <button>Ver más</button>
+        </a>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 producto sala">
+        <a href="vinero.html" class="cardProducto">
+            <img src="img/vinero 1.jpeg">
+            <h4>Vineros</h4>
+            <button>Ver más</button>
+        </a>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 producto habitacion">
+        <a href="hollywood.html" class="cardProducto">
+            <img src="img/hollywood 1.jpeg">
+            <h4>Tocador Hollywood</h4>
+            <button>Ver más</button>
+        </a>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 producto baño">
+        <a href="espejobano.html" class="cardProducto">
+            <img src="img/espejobano 1.png">
+            <h4>Espejos de Baño</h4>
+            <button>Ver más</button>
+        </a>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 producto otro">
+        <a href="mesas.html" class="cardProducto">
+            <img src="img/comedor 6.jpeg">
+            <h4>Mesas Artesanales</h4>
+            <button>Ver más</button>
+        </a>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 producto sala">
+        <a href="muebletv.html" class="cardProducto">
+            <img src="img/muebletv 2.jpg">
+            <h4>Mueble para TV</h4>
+            <button>Ver más</button>
+        </a>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 producto habitacion">
+        <a href="baul.html" class="cardProducto">
+            <img src="img/baul 4.jpg">
+            <h4>Baúl Tapizado</h4>
+            <button>Ver más</button>
+        </a>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 producto otro">
+        <a href="muebleunas.html" class="cardProducto">
+            <img src="img/muebleunas 3.jpeg">
+            <h4>Mueble para uñas</h4>
+            <button>Ver más</button>
+        </a>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 producto sala">
+    <a href="estantelibros.html" class="cardProducto">
+        <img src="img/estantelibros 2.webp">
+        <h4>Estantería para libros</h4>
+        <button>Ver más</button>
+    </a>
+
+    <div class="col-6 col-md-4 col-lg-3 producto otro">
+    <a href="barrabar.html" class="cardProducto">
+        <img src="img/barrabar 1.webp">
+        <h4>Barra tipo bar</h4>
+        <button>Ver más</button>
+    </a>
+</div>
+</div>
+
+
+</div>
+
+</main>
+
+<script>
+function filtrar(categoria){
+    let productos=document.querySelectorAll(".producto");
+
+    productos.forEach(p=>{
+        if(categoria==="todos"||p.classList.contains(categoria)){
+            p.style.display="block";
+        }else{
+            p.style.display="none";
+        }
+    });
+
+    document.querySelectorAll(".btnCat").forEach(btn=>{
+        btn.classList.remove("active");
+    });
+
+    event.target.classList.add("active");
+}
+</script>
+
+</body>
+</html>

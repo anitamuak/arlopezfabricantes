@@ -1,0 +1,143 @@
+body{
+    background:linear-gradient(135deg, #ffffff, #f3ede6);
+    font-family:Georgia;
+}
+
+/* CONTENEDOR */
+.productoInfo{
+    background:linear-gradient(145deg, #ffffff, #f8f6f2);
+    border-radius:25px;
+    padding:25px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.08);
+    border:1px solid #e8d6bd;
+}
+
+/* BOTON VOLVER */
+.btnVolver{
+    text-decoration:none;
+    color:#6b5e55;
+    font-weight:bold;
+    background:#f3ede6;
+    padding:8px 15px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.btnVolver:hover{
+    background:#d4af7f;
+    color:white;
+}
+
+/* CARRUSEL */
+.carousel-item img{
+    height:350px;
+    object-fit:contain;
+    background:#f9f6f2;
+    border-radius:20px;
+    padding:10px;
+}
+
+/* TEXTO */
+.infoProducto h2{
+    color:#5a2e1f;
+    font-weight:bold;
+}
+
+.descripcion{
+    color:#555;
+    line-height:1.7;
+}
+
+/* LISTA */
+.usos ul{
+    padding-left:18px;
+    color:#555;
+}
+
+/* PERSONALIZADO */
+.personalizado{
+    background:#f9f6f2;
+    padding:12px;
+    border-radius:12px;
+    border-left:4px solid #d4af7f;
+    font-style:italic;
+}
+
+/* BOTON */
+.btnComprar{
+    background:linear-gradient(135deg, #d4af7f, #e8d6bd);
+    color:#5a2e1f;
+    border:none;
+    padding:12px 20px;
+    border-radius:12px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btnComprar:hover{
+    background:#5a2e1f;
+    color:white;
+    transform:translateY(-2px);
+}
+/* BOTON WHATSAPP ELEGANTE 💚 */
+.btnWpp{
+    background:linear-gradient(135deg,#25D366,#1ebe5d);
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:12px;
+    font-weight:bold;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    transition:0.3s;
+    box-shadow:0 8px 20px rgba(37,211,102,0.25);
+}
+
+/* ICONO */
+.btnWpp i{
+    font-size:18px;
+}
+/* HACER LOS BOTONES MÁS GRANDES 🔥 */
+.carousel-control-prev,
+.carousel-control-next{
+    width:15%; /* antes era muy pequeño */
+    opacity:1;
+}
+
+/* ICONOS MÁS GRANDES */
+.carousel-control-prev-icon,
+.carousel-control-next-icon{
+    background-color:rgba(0,0,0,0.5);
+    border-radius:50%;
+    width:45px;
+    height:45px;
+    background-size:60%;
+}
+
+/* MEJOR TOQUE EN CELULAR 📱 */
+@media (max-width:768px){
+    .carousel-control-prev,
+    .carousel-control-next{
+        width:25%;
+    }
+
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon{
+        width:55px;
+        height:55px;
+    }
+}
+/* HOVER */
+.btnWpp:hover{
+    background:#1ebe5d;
+    transform:translateY(-2px);
+    box-shadow:0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* RESPONSIVE */
+@media (max-width:768px){
+    .carousel-item img{
+        height:250px;
+    }
+}
